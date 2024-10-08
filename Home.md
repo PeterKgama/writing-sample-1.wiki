@@ -1,6 +1,6 @@
 # Table of Contents
 1. [My Topic Tittle](#Heading-1)
-2. [My topic subtitle](#My-topic-subtitle)
+2. [My topic subtitle](#this-is-a-long-title-for-a-place-to-link-to)
 
 
 # Heading 1
